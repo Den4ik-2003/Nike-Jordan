@@ -1,0 +1,72 @@
+.navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.list {
+    display: flex;
+    gap: 20px;
+    cursor: pointer;
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.orange {
+    color: #ECA938;
+}
+
+.bgOrange {
+    background-color: #ECA938;
+}
+
+.red {
+    color: #D50227;
+}
+
+.bgRed {
+    background-color: #D50227;
+}
+
+.blue {
+    color: #81B6EC;
+}
+
+.bgBlue {
+    background-color: #81B6EC;
+}
+
+.left {
+    width: 40%;
+}
+
+.right {
+    width: 60%;
+}
+
+.text {
+    margin: 15px 0 100px 0;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.price {
+    margin: 5px 0;
+}
+
+.image {
+    height: 100vh;
+}
+
+.dopPhoto {
+    display: flex;
+    flex-direction: column;
+}
